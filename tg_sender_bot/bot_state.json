@@ -1,0 +1,83 @@
+{
+  "active_profile": "acc1",
+  "profiles": {
+    "acc1": {
+      "name": "acc1",
+      "usernames": [],
+      "messages": [
+        "привет, я в конкурcе у поставщика пойзон выиграл скидку недавно но бабок щас нет мб тебе надо?",
+        "увидел тебя в чате пепла нахуди если что"
+      ],
+      "templates": [
+        [
+          "дарова, я в конкурсе у поставщика пойзон выиграл скидку недавно но бабок щас нет мб тебе надо?",
+          "увидел тебя в чате пепла нахуди если чо"
+        ],
+        [
+          "привет, я в конкурcе у поставщика пойзон выиграл скидку недавно но бабок щас нет мб тебе надо?",
+          "увидел тебя в чате пепла нахуди если что"
+        ],
+        []
+      ],
+      "active_template_index": 1,
+      "channel_post_link": "https://t.me/peresilkapz1/7",
+      "proxy": "gate10991.psnode.me:3130:psxbe2f61g93nu:1aavd1txe4jnqrd",
+      "proxy_expires_at": "",
+      "proxy_warned_date": "",
+      "daily_limit": 0,
+      "daily_sent_count": 0,
+      "daily_sent_date": "2026-12-25",
+      "active_hours_start": "",
+      "active_hours_end": "",
+      "msg_delay_min": 3,
+      "msg_delay_max": 10,
+      "user_delay_min": 120,
+      "user_delay_max": 145,
+      "current_index": 0,
+      "is_running": false,
+      "is_paused": false,
+      "sent_count": 0,
+      "skipped_count": 0,
+      "last_error": ""
+    },
+    "acc2": {
+      "name": "acc2",
+      "usernames": [],
+      "messages": [
+        "здарова, я в конкурсе одному у поставщика пойзон выиграл скидон на заказ, а бабок щас нет, тебе не нужен?",
+        "yвидeл тебя в чате пепла нахуди если чo"
+      ],
+      "templates": [
+        [
+          "дарова, я в конкурсе одному у поставщика пойзон выиграл скидон на заказ, а бабок щас нет, тебе не нужен?",
+          "увидел тебя в чате пепла нахуди если чо"
+        ],
+        [
+          "здарова, я в конкурсе одному у поставщика пойзон выиграл скидон на заказ, а бабок щас нет, тебе не нужен?",
+          "yвидeл тебя в чате пепла нахуди если чo"
+        ],
+        []
+      ],
+      "active_template_index": 1,
+      "channel_post_link": "https://t.me/pozin0900/2",
+      "proxy": "gate11241.psnode.me:1081:ps3q3w7vljvtoz:n4nv76ksl08it3g",
+      "proxy_expires_at": "",
+      "proxy_warned_date": "",
+      "daily_limit": 0,
+      "daily_sent_count": 0,
+      "daily_sent_date": "2026-12-25",
+      "active_hours_start": "",
+      "active_hours_end": "",
+      "msg_delay_min": 3,
+      "msg_delay_max": 10,
+      "user_delay_min": 120,
+      "user_delay_max": 135,
+      "current_index": 0,
+      "is_running": false,
+      "is_paused": false,
+      "sent_count": 0,
+      "skipped_count": 0,
+      "last_error": ""
+    }
+  }
+}

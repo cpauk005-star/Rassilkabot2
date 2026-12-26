@@ -1,0 +1,5 @@
+aiogram==3.13.1
+telethon==1.37.0
+python-dotenv==1.0.1
+PySocks==1.7.1
+qrcode[pil]==8.0
